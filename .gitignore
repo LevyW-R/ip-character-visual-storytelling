@@ -1,0 +1,21 @@
+# macOS and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Private runtime memory. Keep generated prompts, feedback and run history local.
+.codex/state/
+state/
+runs.jsonl
+video_runs.jsonl
+index.json
+global.json
+video_index.json
+video_global.json
