@@ -21,14 +21,12 @@ npx skills add https://github.com/LevyW-R/ip-character-visual-storytelling --ski
 
 ### 方式二：直接让 Agent 安装
 
-把下面这段直接发给 Codex：
+以 Codex 为例：
 
 ```text
-请帮我安装这个 Codex Skill：
+请帮我安装这个 Skill：
 https://github.com/LevyW-R/ip-character-visual-storytelling
-
-请将它安装到 ~/.codex/skills/ip-character-visual-storytelling，
-确认 SKILL.md、references 和 scripts 都存在；完成后告诉我如何触发它。
+完成后告诉我如何触发它。
 ```
 
 ### 方式三：手动安装
@@ -39,7 +37,7 @@ cd ~/.codex/skills
 git clone https://github.com/LevyW-R/ip-character-visual-storytelling.git
 ```
 
-安装后重启 Codex 即可使用。其他支持本地 Skill 的 Agent，可将整个仓库放入对应的 Skills 目录后重启。
+安装后重启 Agent 即可使用。
 
 ## 怎么用
 
@@ -49,7 +47,7 @@ git clone https://github.com/LevyW-R/ip-character-visual-storytelling.git
 - `给黑崎一护写一段法国网球公开赛现场的提示词。`
 - `给夏油杰写一段教堂婚礼现场的提示词。`
 - `参考这张图，把人物换成日向雏田。`
-- `让这张已经是五条悟的图片动起来，5 秒。`
+- `让这张图片动起来，5 秒。`
 
 ### 使用流程
 
